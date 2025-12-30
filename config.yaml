@@ -1,0 +1,28 @@
+# Configuration du LLM Firewall
+firewall:
+  # Seuil de similarité sémantique (0.0 - 1.0)
+  semantic_threshold: 0.65
+  
+  # Activation des modules
+  enable_rules: true
+  enable_semantic: true
+  enable_rewriting: true
+  
+  # Mode de sécurité
+  security_mode: "balanced"  # strict, balanced, permissive
+  
+  # Seuils par mode
+  thresholds: 
+    strict: 0.50
+    balanced: 0.65
+    permissive: 0.80
+
+# Modèle d'embeddings
+model:  
+  name: "all-MiniLM-L6-v2"  # Léger et rapide
+  cache_dir: "./models"
+
+# Logging
+logging:
+  enabled: true
+  level: "INFO"
